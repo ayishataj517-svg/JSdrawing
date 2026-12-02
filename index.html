@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎨 Creative Drawing App</h1>
+        <p class="subtitle">Create your own beautiful drawings!</p>
+
+        <div class="toolbar">
+            <div class="tools">
+                <button class="tool active" data-tool="pencil">Pencil</button>
+                <button class="tool" data-tool="line">Line</button>
+                <button class="tool" data-tool="rectangle">Rectangle</button>
+                <button class="tool" data-tool="circle">Circle</button>
+                <button class="tool" data-tool="eraser">Eraser</button>
+            </div>
+
+            <div class="settings">
+                <label>Drawing Color</label>
+                <input type="color" id="color" value="#2563eb">
+
+                <label>Line Width</label>
+                <input type="range" id="width"
+                       min="1" max="30" value="5">
+                <span id="widthValue">5</span>
+            </div>
+
+            <div class="actions">
+                <button id="clear">Clear Canvas</button>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="canvas" width="1000" height="600"></canvas>
+        </div>
+
+        <p class="footer">Made with HTML, CSS and JavaScript </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
